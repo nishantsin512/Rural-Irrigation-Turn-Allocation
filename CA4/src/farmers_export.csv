@@ -1,0 +1,3 @@
+FarmerID,Name,Village,LandArea,CropType,WaterSource,TurnDate,StartHour,DurationHours,Status
+123456,"Nishant Kumar","Somnaha",35.96,"Rice","Canal","08-12-2026",11,9,A
+123457,"Prashant","Lohara",45.36,"Wheat","Well","09-12-2026",8,12,A
